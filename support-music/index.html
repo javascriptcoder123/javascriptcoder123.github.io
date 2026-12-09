@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · MusicMatched</title>
+  <meta name="description" content="Help with MusicMatched: connecting Spotify, matching, messages, safety and your account.">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --pink: #ff5485;
+      --purple: #8c5cff;
+      --bg: #ffffff;
+      --surface: #f6f5f8;
+      --text: #1b1a1f;
+      --muted: #5f5c68;
+      --border: #e6e3ec;
+      --link: #c9306a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0d11;
+        --surface: #1a1820;
+        --text: #f1eff5;
+        --muted: #a9a5b3;
+        --border: #2c2934;
+        --link: #ff86a8;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    header {
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      color: #fff;
+      padding: 56px 24px 48px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: -0.01em; }
+    .brand svg { width: 40px; height: 40px; flex: none; }
+    h1 { font-size: clamp(32px, 6vw, 44px); line-height: 1.1; margin: 24px 0 8px; letter-spacing: -0.02em; }
+    header p { margin: 0; opacity: 0.9; }
+    main { padding: 40px 24px 64px; }
+    h2 { font-size: 22px; line-height: 1.3; margin: 44px 0 12px; letter-spacing: -0.01em; }
+    a { color: var(--link); }
+    .muted { color: var(--muted); }
+    ul, ol { padding-left: 22px; }
+    li { margin: 6px 0; }
+
+    .contact {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .contact h2 { margin-top: 0; }
+    .button {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .button:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+    .contact p:last-child { margin-bottom: 0; }
+
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 4px 0;
+    }
+    details:first-of-type { border-top: 1px solid var(--border); }
+    summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 14px 32px 14px 0;
+      font-weight: 600;
+      position: relative;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      position: absolute;
+      right: 4px;
+      top: 10px;
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    details[open] summary::after { content: "–"; }
+    summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 4px; }
+    details > div { padding: 0 0 16px; }
+    details > div > :first-child { margin-top: 0; }
+    details > div > :last-child { margin-bottom: 0; }
+
+    footer { border-top: 1px solid var(--border); padding: 24px; font-size: 14px; }
+    footer a { margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true">
+          <rect width="1024" height="1024" rx="230" fill="#fff" fill-opacity="0.18"/>
+          <path fill="#fff" d="M512 838C400 750 170 610 170 410C170 190 430 170 512 300C594 170 854 190 854 410C854 610 624 750 512 838Z"/>
+          <g fill="#c25bc4">
+            <rect x="361" y="450" width="46" height="110" rx="23"/>
+            <rect x="437" y="400" width="46" height="210" rx="23"/>
+            <rect x="513" y="355" width="46" height="300" rx="23"/>
+            <rect x="589" y="410" width="46" height="190" rx="23"/>
+            <rect x="665" y="455" width="46" height="100" rx="23"/>
+          </g>
+        </svg>
+        MusicMatched
+      </div>
+      <h1>Support</h1>
+      <p>Help with connecting Spotify, matching, messages and your account.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="contact" aria-labelledby="contact">
+      <h2 id="contact">Contact us</h2>
+      <p>Can't find your answer below? Send us an email and we'll get back to you, usually within 2 business days.</p>
+      <p><a class="button" href="mailto:YOUR_CONTACT_EMAIL?subject=MusicMatched%20support">Email support</a></p>
+      <p class="muted">It helps to include your iPhone model, iOS version, and a screenshot of any error message.</p>
+    </section>
+
+    <h2 id="getting-started">Getting started</h2>
+
+    <details>
+      <summary>How does MusicMatched work?</summary>
+      <div>
+        <ol>
+          <li>Tap <strong>Connect with Spotify</strong> and approve read-only access.</li>
+          <li>Add your first name, age, city and a short bio.</li>
+          <li>Swipe through people ranked by how closely their music matches yours. Swipe right or tap ♥ to like, swipe left or tap ✕ to pass.</li>
+          <li>When you both like each other, it's a match, and you can start chatting.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details>
+      <summary>Do I need a Spotify account?</summary>
+      <div>
+        <p>Yes. MusicMatched uses your Spotify top songs and artists to find your matches. Free and Premium accounts both work. Want to look around first? Tap <strong>Try the demo</strong> on the welcome screen to explore the app with sample profiles. Nothing from the demo is uploaded.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Will MusicMatched post to Spotify or change my account?</summary>
+      <div>
+        <p>No. We only ask for permission to read your top songs and artists and basic profile info. We can't post, follow, change playlists or play music on your account.</p>
+      </div>
+    </details>
+
+    <h2 id="matching">Matching</h2>
+
+    <details>
+      <summary>How is my match percentage calculated?</summary>
+      <div>
+        <p>We compare three things between you and each person:</p>
+        <ul>
+          <li><strong>Artists</strong> you both listen to (counts the most)</li>
+          <li><strong>Songs</strong> you both have in your top tracks</li>
+          <li><strong>Genres</strong> you share</li>
+        </ul>
+        <p>Your highest-ranked favorites count more, so sharing a #1 artist matters more than sharing a #40. Tap any profile card to see the full breakdown and every song and artist you have in common.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>My top songs look out of date. How do I update them?</summary>
+      <div>
+        <p>Go to the <strong>Profile</strong> tab and tap <strong>Refresh from Spotify</strong>. You can also choose which period you're matched on: the last 4 weeks, the last 6 months or the last year. Spotify updates top songs roughly once a day, so very recent listening may take a little while to show up.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>I'm not seeing anyone new in Discover.</summary>
+      <div>
+        <p>You've seen everyone available right now. Tap <strong>Refresh</strong> or check back later as new people join. People you've already liked or passed on don't reappear.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>I liked someone but we didn't match.</summary>
+      <div>
+        <p>A match only happens when both people like each other. If they like you later, the match will appear automatically in your <strong>Matches</strong> tab. For privacy, nobody can see who liked them unless they like that person back.</p>
+      </div>
+    </details>
+
+    <h2 id="troubleshooting">Troubleshooting</h2>
+
+    <details>
+      <summary>"Spotify refused access" when connecting</summary>
+      <div>
+        <p>Spotify didn't allow MusicMatched to read your data. Try these steps:</p>
+        <ol>
+          <li>Make sure you're signing in to the Spotify account you normally use.</li>
+          <li>Go to <a href="https://www.spotify.com/account/apps/" rel="noopener">spotify.com/account/apps</a>, remove MusicMatched if it's listed, then connect again in the app.</li>
+          <li>If it still fails, email us with a screenshot of the error.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details>
+      <summary>"Spotify doesn't have enough listening history for this account yet"</summary>
+      <div>
+        <p>Spotify only creates top songs and artists after you've listened for a while. This often happens with new or rarely used accounts. Listen to some music for a few days, then try connecting again.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>"Your Spotify session expired. Please reconnect Spotify."</summary>
+      <div>
+        <p>Tap <strong>Refresh from Spotify</strong> again and approve the sign-in. This is usually instant. If it keeps happening, sign out from the Profile tab and connect again. Your matches and messages are saved to your account and will still be there.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>The Spotify sign-in window closes or won't load</summary>
+      <div>
+        <ul>
+          <li>Check your internet connection and try again.</li>
+          <li>Make sure your iPhone's date and time are set automatically (Settings › General › Date &amp; Time).</li>
+          <li>Update to the latest version of MusicMatched from the App Store.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>My messages aren't showing up</summary>
+      <div>
+        <p>Messages arrive in real time while the app is open. If one seems missing, go back to the Matches tab and open the conversation again, or close and reopen the app. Check that you're connected to the internet.</p>
+      </div>
+    </details>
+
+    <h2 id="safety">Safety</h2>
+
+    <details>
+      <summary>How do I report someone?</summary>
+      <div>
+        <p>Email us at <a href="mailto:YOUR_CONTACT_EMAIL?subject=Report%20a%20user">YOUR_CONTACT_EMAIL</a> with the person's first name, age and city as shown on their profile, plus a description of what happened and screenshots if you have them. We review every report and remove people who break our rules. If you're ever in danger, contact your local emergency services first.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Tips for meeting someone safely</summary>
+      <div>
+        <ul>
+          <li>Keep conversations in the app until you feel comfortable.</li>
+          <li>Never send money or financial information to someone you've met online.</li>
+          <li>Meet for the first time in a busy public place, like a show or a café, and arrange your own transportation.</li>
+          <li>Tell a friend where you're going and who you're meeting.</li>
+          <li>Trust your instincts. You can leave at any time.</li>
+        </ul>
+      </div>
+    </details>
+
+    <h2 id="account">Your account &amp; privacy</h2>
+
+    <details>
+      <summary>Who can see my profile?</summary>
+      <div>
+        <p>Other signed-in members can see your first name, age, city, bio, profile photo and top songs and artists. Your email address and who you've liked are never shown. Only you and your match can read your messages. Read the full <a href="../privacy/">Privacy Policy</a>.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I sign out?</summary>
+      <div>
+        <p>Go to the <strong>Profile</strong> tab, scroll to the bottom and tap <strong>Sign out</strong>.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I delete my account?</summary>
+      <div>
+        <p>Email us at <a href="mailto:YOUR_CONTACT_EMAIL?subject=Delete%20my%20account">YOUR_CONTACT_EMAIL</a> from the email address on your Spotify account. If you can't, include your MusicMatched first name and city. We'll delete your profile, music data, likes, matches and messages within 30 days and confirm by email.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I disconnect Spotify?</summary>
+      <div>
+        <p>Go to <a href="https://www.spotify.com/account/apps/" rel="noopener">spotify.com/account/apps</a> and select <strong>Remove access</strong> next to MusicMatched. This stops us from reading new data from Spotify. To also remove the data we've already stored, delete your account as described above.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Who can use MusicMatched?</summary>
+      <div>
+        <p>MusicMatched is for people aged 18 and over.</p>
+      </div>
+    </details>
+  </main>
+
+  <footer>
+    <div class="wrap muted">
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="mailto:YOUR_CONTACT_EMAIL">Contact</a>
+      <p>© 2026 MusicMatched. Spotify is a trademark of Spotify AB. MusicMatched is not affiliated with or endorsed by Spotify.</p>
+    </div>
+  </footer>
+</body>
+</html>
